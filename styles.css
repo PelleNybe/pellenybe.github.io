@@ -1,21 +1,32 @@
-/* Tailwind is taking care of most of the styling, so we only need a few overrides for things like specific animations or scrollbar. */
+:root {
+  --bg-obsidian: #0b0e14;
+  --bg-surface: #121721;
+  --bg-surface-elevated: #181f2c;
+  --border-subtle: #263042;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --accent-emerald: #10b981;
+  --accent-emerald-bright: #34d399;
+  --accent-cyan: #38bdf8;
+}
 
-@layer utilities {
-  .text-shadow {
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-  }
-  .text-shadow-sm {
-    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
-  }
-  .text-shadow-md {
-    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
-  }
-  .text-shadow-lg {
-    text-shadow: 15px 15px 30px rgba(0, 0, 0, 0.5);
-  }
-  .text-shadow-none {
-    text-shadow: none;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+}
+
+body {
+  min-height: 100dvh;
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  display: inline-block;
+  vertical-align: middle;
+  line-height: 1;
 }
 
 /* Custom Scrollbar */
@@ -23,43 +34,63 @@
   width: 8px;
   height: 8px;
 }
+
 ::-webkit-scrollbar-track {
-  background: var(--color-surface, #111317);
+  background: var(--bg-obsidian);
 }
+
 ::-webkit-scrollbar-thumb {
-  background: var(--color-outline-variant, #444749);
+  background: var(--border-subtle);
   border-radius: 4px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-outline, #8e9193);
+  background: var(--accent-emerald);
 }
 
-/* Specific Web3 Demo enhancements */
-#web3-demo {
-  scroll-margin-top: 100px;
-}
-#connect-wallet-btn {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-#connect-wallet-btn:active {
-  transform: scale(0.95);
+/* Subtle architectural grid background */
+.tech-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(38, 48, 66, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(38, 48, 66, 0.25) 1px, transparent 1px);
+  background-size: 28px 28px;
 }
 
-/* Specific Gapbot Container enhancements */
-#gapbot-3d-container {
-  scroll-margin-top: 100px;
-  position: relative;
+/* Scroll anchor offsets for sticky header */
+#overview,
+#gapbot-3d-container,
+#web3-demo,
+#projects,
+#insights,
+#contact-section {
+  scroll-margin-top: 88px;
 }
 
-/* Insights enhancements */
-#insights {
-  scroll-margin-top: 100px;
-}
-
+/* Interactive transitions */
+.project-card,
 #blog-grid .feature-card {
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
+
+.project-card:hover,
 #blog-grid .feature-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.2);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -10px rgba(16, 185, 129, 0.14), 0 8px 16px -8px rgba(0, 0, 0, 0.5);
+}
+
+#connect-wallet-btn {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#connect-wallet-btn:active {
+  transform: scale(0.97);
+}
+
+/* Accessible focus rings */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-emerald-bright);
+  outline-offset: 2px;
 }

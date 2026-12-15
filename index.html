@@ -1,669 +1,767 @@
 <!DOCTYPE html>
 <html class="dark" lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Pelle Nyberg — Staff Software Engineer</title>
-<!-- Fonts -->
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<!-- Material Symbols Outlined -->
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<!-- Tailwind CSS with custom configuration -->
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          "colors": {
-            "primary-container": "#e1e3e4",
-            "surface": "#111317",
-            "on-tertiary-container": "#576679",
-            "on-secondary": "#3c2f00",
-            "on-surface": "#e2e2e8",
-            "primary": "#ffffff",
-            "secondary-fixed": "#ffe088",
-            "surface-tint": "#c5c7c8",
-            "surface-variant": "#333539",
-            "on-background": "#e2e2e8",
-            "on-primary-container": "#626566",
-            "on-surface-variant": "#c4c7c8",
-            "inverse-surface": "#e2e2e8",
-            "on-primary": "#2e3132",
-            "surface-container": "#1e2024",
-            "surface-dim": "#111317",
-            "on-secondary-fixed-variant": "#574500",
-            "tertiary-container": "#d4e4fa",
-            "outline": "#8e9193",
-            "tertiary-fixed": "#d4e4fa",
-            "primary-fixed-dim": "#c5c7c8",
-            "error-container": "#93000a",
-            "surface-container-highest": "#333539",
-            "on-primary-fixed": "#191c1d",
-            "secondary-fixed-dim": "#e9c349",
-            "on-error-container": "#ffdad6",
-            "primary-fixed": "#e1e3e4",
-            "inverse-on-surface": "#2f3035",
-            "tertiary": "#ffffff",
-            "on-secondary-container": "#342800",
-            "on-primary-fixed-variant": "#454748",
-            "on-tertiary-fixed": "#0d1c2d",
-            "surface-container-high": "#282a2e",
-            "secondary": "#e9c349",
-            "on-tertiary": "#233143",
-            "on-tertiary-fixed-variant": "#39485a",
-            "on-error": "#690005",
-            "inverse-primary": "#5c5f60",
-            "outline-variant": "#444749",
-            "on-secondary-fixed": "#241a00",
-            "surface-container-low": "#1a1c20",
-            "error": "#ffb4ab",
-            "secondary-container": "#af8d11",
-            "surface-bright": "#37393e",
-            "background": "#111317",
-            "tertiary-fixed-dim": "#b9c8de",
-            "surface-container-lowest": "#0c0e12"
-          },
-          "borderRadius": {
-            "DEFAULT": "0.25rem",
-            "lg": "0.5rem",
-            "xl": "0.75rem",
-            "full": "9999px"
-          },
-          "spacing": {
-            "space-xl": "2.5rem",
-            "margin-mobile": "1.25rem",
-            "space-lg": "1.5rem",
-            "space-sm": "0.5rem",
-            "gutter-mobile": "1rem",
-            "margin": "3rem",
-            "space-xs": "0.25rem",
-            "gutter": "1.5rem",
-            "space-md": "1rem"
-          },
-          "fontFamily": {
-            "label-md": ["JetBrains Mono"],
-            "display-xl": ["Plus Jakarta Sans"],
-            "body-sm": ["Inter"],
-            "headline-sm": ["Plus Jakarta Sans"],
-            "body-md": ["Inter"],
-            "headline-md": ["Plus Jakarta Sans"],
-            "body-lg": ["Inter"],
-            "headline-lg-mobile": ["Plus Jakarta Sans"],
-            "headline-lg": ["Plus Jakarta Sans"],
-            "display-xl-mobile": ["Plus Jakarta Sans"],
-            "label-sm": ["JetBrains Mono"]
-          },
-          "fontSize": {
-            "label-md": ["0.8125rem", { "lineHeight": "1.125rem", "letterSpacing": "0.04em", "fontWeight": "500" }],
-            "display-xl": ["3.75rem", { "lineHeight": "4.25rem", "letterSpacing": "-0.035em", "fontWeight": "600" }],
-            "body-sm": ["0.8125rem", { "lineHeight": "1.25rem", "letterSpacing": "0.005em", "fontWeight": "400" }],
-            "headline-sm": ["1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "500" }],
-            "body-md": ["0.9375rem", { "lineHeight": "1.5rem", "letterSpacing": "0em", "fontWeight": "400" }],
-            "headline-md": ["1.5rem", { "lineHeight": "2rem", "letterSpacing": "-0.015em", "fontWeight": "500" }],
-            "body-lg": ["1.125rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "400" }],
-            "headline-lg-mobile": ["1.75rem", { "lineHeight": "2.25rem", "letterSpacing": "-0.02em", "fontWeight": "600" }],
-            "headline-lg": ["2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.025em", "fontWeight": "600" }],
-            "display-xl-mobile": ["2.25rem", { "lineHeight": "2.75rem", "letterSpacing": "-0.025em", "fontWeight": "600" }],
-            "label-sm": ["0.6875rem", { "lineHeight": "1rem", "letterSpacing": "0.06em", "fontWeight": "500" }]
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pelle Nyberg — Founder &amp; CEO @ Corax CoLAB | Edge AI, Robotics &amp; PQC</title>
+  <meta name="description" content="Portfolio and engineering showcase of Pelle Nyberg, Founder &amp; CEO of Corax CoLAB in Gothenburg, Sweden. Building autonomous robotics (GAPbot), Edge AI, Post-Quantum Cryptography, and Web3/MCP systems."/>
+  <meta name="theme-color" content="#10b981"/>
+  <meta property="og:title" content="Pelle Nyberg — Corax CoLAB"/>
+  <meta property="og:description" content="Deep Tech Developer &amp; AI/Robotics Innovator bridging autonomous software intelligence with physical hardware, post-quantum security, and GreenTech."/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://pellenybe.github.io/"/>
+  <meta property="og:image" content="https://pellenybe.github.io/images/coraxcolabloggarund.png"/>
+  <link rel="icon" type="image/png" href="images/coraxcolabloggarund.png"/>
+  <link rel="manifest" href="manifest.json"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    if (typeof tailwind !== "undefined") {
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              obsidian: "#0b0e14",
+              surface: "#121721",
+              "surface-elevated": "#181f2c",
+              "border-subtle": "#263042",
+              emerald: {
+                400: "#34d399",
+                500: "#10b981",
+                600: "#059669"
+              },
+              cyan: {
+                400: "#38bdf8",
+                500: "#0ea5e9"
+              }
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+              display: ["Plus Jakarta Sans", "Inter", "system-ui", "sans-serif"],
+              mono: ["JetBrains Mono", "ui-monospace", "monospace"]
+            }
           }
         }
-      }
+      };
     }
   </script>
-<style>
-    .material-symbols-outlined {
-      font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
-      display: inline-block;
-      vertical-align: middle;
-      line-height: 1;
-    }
-    html {
-      scroll-behavior: smooth;
-    }
-    body {
-      min-height: max(884px, 100dvh);
-    }
-  </style>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="manifest" href="manifest.json">
-  </head>
-<body class="bg-background text-on-surface antialiased selection:bg-secondary selection:text-surface-container-lowest pb-24 md:pb-12 min-h-screen">
-<!-- Shared Component: TopAppBar -->
-<header class="bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 docked full-width top-0 sticky z-50">
-<div class="flex justify-between items-center w-full px-5 py-3.5 max-w-7xl mx-auto">
-<div class="flex items-center space-x-3">
-<!-- Leading Avatar / Monogram -->
-<div class="w-8 h-8 rounded-full bg-surface-container-high border border-outline-variant flex items-center justify-center text-primary font-headline-sm text-label-md font-semibold tracking-tight shadow-inner">
-          PN
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="bg-obsidian text-slate-100 font-sans antialiased selection:bg-emerald-500 selection:text-obsidian pb-24 md:pb-12">
+
+  <!-- Sticky Top Navigation -->
+  <header class="sticky top-0 z-50 bg-obsidian/85 backdrop-blur-md border-b border-border-subtle">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#overview" class="flex items-center gap-3 group">
+        <img src="images/coraxcolabloggarund.png" alt="Corax CoLAB Logo" class="w-9 h-9 rounded-full border border-emerald-500/40 object-cover shadow-sm group-hover:border-emerald-400 transition-colors"/>
+        <div>
+          <span class="font-display font-bold text-slate-100 text-base leading-tight block">Pelle Nyberg</span>
+          <span class="font-mono text-[11px] text-emerald-400 tracking-wide block">Founder &amp; CEO · Corax CoLAB</span>
         </div>
-<div>
-<span class="text-headline-sm font-headline-sm tracking-tight text-on-surface font-semibold block leading-tight">Pelle Nyberg</span>
-<span class="text-label-sm font-label-sm text-outline tracking-wider">Staff Software Engineer</span>
-</div>
-</div>
-<!-- Right Status Chip & Mobile Menu / Action -->
-<div class="flex items-center space-x-3">
-<div class="hidden sm:flex items-center space-x-2 px-2.5 py-1 rounded-full bg-surface-container-low border border-outline-variant/60">
-<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
-<span class="text-label-sm font-label-sm text-on-surface-variant">Available for Q3 projects</span>
-</div>
-<button aria-label="Open menu" class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95 transition-transform duration-150 p-1">
-<span class="material-symbols-outlined" data-icon="menu">menu</span>
-</button>
-</div>
-</div>
-</header>
-<!-- Main Content Layout Container -->
-<main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16 sm:space-y-24 pt-8">
-<!-- 1. Hero Section -->
-<section class="hero relative pt-4 pb-8 sm:pt-12 sm:pb-12">
-<!-- Ambient Glow (Subtle obsidian tone) -->
-<div class="absolute top-0 left-1/2 -translate-x-1/2 w-72 h-72 bg-surface-container-high/40 rounded-full blur-3xl pointer-events-none -z-10"></div>
-<!-- Status Pill for Mobile screens -->
-<div class="sm:hidden mb-6 inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-surface-container-low border border-outline-variant/60">
-<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
-<span class="text-label-sm font-label-sm text-on-surface-variant">Available for Q3 projects</span>
-</div>
-<div class="space-y-6">
-<div class="space-y-3">
-<p class="text-label-md font-label-md text-secondary tracking-widest uppercase">Autonomous Edge • Distributed Mesh • High-Performance Web</p>
-<h1 class="text-headline-lg-mobile sm:text-headline-lg md:text-display-xl font-display-xl tracking-tight text-primary font-semibold leading-tight">
-            Crafting resilient systems at the intersection of hardware, distributed networks, and refined interfaces.
-          </h1>
-</div>
-<p class="text-body-md sm:text-body-lg font-body-md sm:font-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
-          I am Pelle Nyberg, an engineering leader and architect designing fault-tolerant low-latency embedded firmware, decentralized consensus state engines, and mathematical visualization systems.
-        </p>
-<!-- Tech Stack Badges -->
-<div class="flex flex-wrap gap-2 pt-2">
-<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container border border-outline-variant/50 text-label-sm font-label-sm text-outline text-on-surface-variant">
-            TypeScript
-          </span>
-<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container border border-outline-variant/50 text-label-sm font-label-sm text-outline text-on-surface-variant">
-            Rust
-          </span>
-<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container border border-outline-variant/50 text-label-sm font-label-sm text-outline text-on-surface-variant">
-            WebGL / GLSL
-          </span>
-<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container border border-outline-variant/50 text-label-sm font-label-sm text-outline text-on-surface-variant">
-            Go
-          </span>
-<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container border border-outline-variant/50 text-label-sm font-label-sm text-outline text-on-surface-variant">
-            Zero-Knowledge State
-          </span>
-<span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container border border-outline-variant/50 text-label-sm font-label-sm text-outline text-on-surface-variant">
-            Python
-          </span>
-</div>
-<!-- Action Buttons -->
-<div class="flex flex-col sm:flex-row gap-3 pt-4">
-<a class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-primary text-on-primary font-headline-sm text-label-md font-medium hover:bg-primary-container transition-all duration-200 active:scale-95 shadow-sm" href="#gapbot-3d-container">
-<span>View Showcase Projects</span>
-<span class="material-symbols-outlined ml-2 text-label-md" data-icon="arrow_downward">arrow_downward</span>
-</a>
-<a class="inline-flex items-center justify-center px-6 py-3 rounded-lg bg-transparent border border-outline-variant text-primary font-headline-sm text-label-md font-medium hover:bg-surface-container hover:border-outline transition-all duration-200 active:scale-95" href="#contact-section">
-<span>Get in Touch</span>
-<span class="material-symbols-outlined ml-2 text-label-md" data-icon="north_east">north_east</span>
-</a>
-</div>
-</div>
-</section>
-<!-- 2. 3D Showcase Container for Robotics: GapBot Autonomous Rover -->
-<section class="space-y-4">
-<div class="flex items-baseline justify-between">
-<div>
-<span class="text-label-sm font-label-sm text-outline uppercase tracking-wider block">Edge Robotics Engineering</span>
-<h2 class="text-headline-md font-headline-md text-primary font-semibold">GapBot Autonomous Rover</h2>
-</div>
-<span class="text-label-sm font-label-sm text-secondary px-2.5 py-0.5 rounded border border-secondary/30 bg-surface-container-high hidden sm:inline-block">Physical Artifact 01</span>
-</div>
-<!-- Main Showcase Card -->
-<div class="rounded-xl border border-outline-variant/60 bg-surface-container-low overflow-hidden relative shadow-2xl transition-all duration-300" id="gapbot-3d-container">
-<!-- Viewport Top Bar / Telemetry Status HUD -->
-<div class="flex items-center justify-between px-4 py-3 border-b border-outline-variant/40 bg-surface/90 backdrop-blur-sm">
-<div class="flex items-center space-x-2">
-<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
-<span class="text-label-sm font-label-sm text-on-surface">SYS.STATUS: CALIBRATED</span>
-</div>
-<div class="flex items-center space-x-3 text-label-sm font-label-sm text-outline">
-<span class="hidden sm:inline">RTOS V4.2</span>
-<span>FREQ: 1000Hz</span>
-</div>
-</div>
-<!-- 3D Interactive Simulation Viewport Canvas -->
-<div class="relative w-full h-72 sm:h-96 bg-surface-container-lowest flex items-center justify-center overflow-hidden group">
-<!-- Perspective Grid Surface -->
-<div class="absolute inset-0 opacity-20 bg-[radial-gradient(#8e9193_1px,transparent_1px)] [background-size:16px_16px]"></div>
-<!-- Rover Visual Simulation Graphic (Technical Hardware Presentation) -->
-<div class="relative z-10 w-full h-full flex flex-col items-center justify-center p-6">
-<img alt="GapBot Autonomous Rover Model Preview" class="w-full h-full object-contain filter contrast-125 drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)] opacity-95 transition-transform duration-700 group-hover:scale-105" data-alt="Technical architectural blueprint and minimalist obsidian hardware rendering of an autonomous micro rover robotics system suspended in a quiet studio space. Deep obsidian and muted charcoal surfaces with subtle gold wireframe highlights and precision mechanical actuators. Studio ambient lighting with sharp precision edge highlights and editorial technical craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI9KabEkPMnPGsoVTWSmDJRKVL12F_Olq0zBPnQEy2N5BrbJl_rtyyB4xEk3jrl5S9XWAiR3ALkahh3kw-MOSF9amdqeaMzyC8wqt-rdXW84wuJK7bBv2VfOsLxyDX5jFYqF3r28Obupfk8hWtB4G1_fXk6cT12yrIUhGkKlZo3Fsr1PZwUvcH91AxwnojXfKGOW4EdV_9yPni1SaAcnPiVeJWlph1HHtK3EuEuu6VyVBIrdzGJ1oKaEmWGt7b0xkzWC2tCyqVAyqA"/>
-<!-- Interactive View Rotation Overlay Controls -->
-<div class="absolute bottom-4 left-4 right-4 flex items-center justify-between pointer-events-auto">
-<div class="flex items-center space-x-1.5 bg-surface-dim/80 backdrop-blur-md px-2.5 py-1.5 rounded-full border border-outline-variant/50">
-<button class="px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-surface-container-high text-primary hover:text-secondary transition-colors" onclick="this.classList.toggle(`text-secondary`)">Isometric</button>
-<button class="px-2 py-0.5 rounded-full text-label-sm font-label-sm text-outline hover:text-primary transition-colors">LiDAR Mesh</button>
-<button class="px-2 py-0.5 rounded-full text-label-sm font-label-sm text-outline hover:text-primary transition-colors">Actuators</button>
-</div>
-<div class="hidden sm:flex items-center space-x-1 bg-surface-dim/80 backdrop-blur-md px-3 py-1 rounded-full border border-outline-variant/50 text-label-sm font-label-sm text-outline">
-<span class="material-symbols-outlined text-sm mr-1" data-icon="3d_rotation">3d_rotation</span>
-<span>Drag to Orbit 360°</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Telemetry & Specs Grid -->
-<div class="grid grid-cols-2 sm:grid-cols-4 divide-x divide-y sm:divide-y-0 divide-outline-variant/30 border-t border-outline-variant/40 bg-surface-container-low">
-<div class="p-3.5 sm:p-4">
-<span class="text-label-sm font-label-sm text-outline block">IMU Fusion</span>
-<span class="text-headline-sm font-headline-sm text-primary font-semibold mt-0.5 block">1.2ms</span>
-<span class="text-body-sm font-body-sm text-on-surface-variant">Deterministic loop</span>
-</div>
-<div class="p-3.5 sm:p-4">
-<span class="text-label-sm font-label-sm text-outline block">SLAM Precision</span>
-<span class="text-headline-sm font-headline-sm text-primary font-semibold mt-0.5 block">99.4%</span>
-<span class="text-body-sm font-body-sm text-on-surface-variant">Sub-millimeter drift</span>
-</div>
-<div class="p-3.5 sm:p-4">
-<span class="text-label-sm font-label-sm text-outline block">Core Engine</span>
-<span class="text-headline-sm font-headline-sm text-primary font-semibold mt-0.5 block">Embedded Rust</span>
-<span class="text-body-sm font-body-sm text-on-surface-variant">Zero-alloc safety</span>
-</div>
-<div class="p-3.5 sm:p-4">
-<span class="text-label-sm font-label-sm text-outline block">Topology</span>
-<span class="text-headline-sm font-headline-sm text-secondary font-semibold mt-0.5 block">Sub-Surface</span>
-<span class="text-body-sm font-body-sm text-on-surface-variant">Extreme friction</span>
-</div>
-</div>
-<!-- Descriptive Synopsis -->
-<div class="p-5 sm:p-6 border-t border-outline-variant/30 space-y-3 bg-surface-container">
-<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
-            GapBot is a proprietary micro-traversal robotic chassis designed for extreme confined environments. Built upon an asynchronous bare-metal Rust control architecture with custom Kalman-filtered sensor fusion, GapBot navigates millimetric pipe channels without relying on external positioning beacons.
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#overview" data-nav-link class="hover:text-emerald-400 transition-colors">Overview</a>
+        <a href="#gapbot-3d-container" data-nav-link class="hover:text-emerald-400 transition-colors">GAP Ecosystem</a>
+        <a href="#web3-demo" data-nav-link class="hover:text-emerald-400 transition-colors">Security &amp; Web3</a>
+        <a href="#projects" data-nav-link class="hover:text-emerald-400 transition-colors">Projects</a>
+        <a href="#insights" data-nav-link class="hover:text-emerald-400 transition-colors">Insights</a>
+        <a href="#contact-section" data-nav-link class="hover:text-emerald-400 transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="https://github.com/PelleNybe" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface border border-border-subtle text-xs font-mono text-slate-200 hover:border-emerald-500/60 hover:text-emerald-400 transition-colors">
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">code</span>
+          <span>@PelleNybe</span>
+        </a>
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg bg-surface border border-border-subtle text-slate-200 hover:text-emerald-400 hover:border-emerald-500/60 transition-colors">
+          <span class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Menu Drawer -->
+    <div id="mobile-nav-drawer" class="hidden md:hidden border-t border-border-subtle bg-surface/95 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col gap-2 text-sm font-medium">
+        <a href="#overview" data-mobile-nav-link class="px-3 py-2 rounded-lg text-slate-200 hover:bg-surface-elevated hover:text-emerald-400 transition-colors">Overview</a>
+        <a href="#gapbot-3d-container" data-mobile-nav-link class="px-3 py-2 rounded-lg text-slate-200 hover:bg-surface-elevated hover:text-emerald-400 transition-colors">GAP Ecosystem</a>
+        <a href="#web3-demo" data-mobile-nav-link class="px-3 py-2 rounded-lg text-slate-200 hover:bg-surface-elevated hover:text-emerald-400 transition-colors">Security &amp; Web3</a>
+        <a href="#projects" data-mobile-nav-link class="px-3 py-2 rounded-lg text-slate-200 hover:bg-surface-elevated hover:text-emerald-400 transition-colors">Projects</a>
+        <a href="#insights" data-mobile-nav-link class="px-3 py-2 rounded-lg text-slate-200 hover:bg-surface-elevated hover:text-emerald-400 transition-colors">Insights</a>
+        <a href="#contact-section" data-mobile-nav-link class="px-3 py-2 rounded-lg text-slate-200 hover:bg-surface-elevated hover:text-emerald-400 transition-colors">Contact</a>
+        <a href="https://github.com/PelleNybe" target="_blank" rel="noopener noreferrer" class="mt-1 px-3 py-2 rounded-lg bg-surface-elevated border border-border-subtle text-emerald-400 font-mono text-xs inline-flex items-center justify-between">
+          <span>GitHub (@PelleNybe)</span>
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 sm:space-y-24 pt-10 sm:pt-14">
+
+    <!-- 1. Hero Section -->
+    <section id="overview" class="hero relative">
+      <div class="absolute -top-8 left-1/2 -translate-x-1/2 w-80 h-80 bg-emerald-500/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface border border-border-subtle text-xs font-mono text-slate-300 mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Gothenburg, Sweden · Corax CoLAB</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-6">
+          <p class="font-mono text-xs sm:text-sm uppercase tracking-widest text-emerald-400">
+            Autonomous Robotics • Edge AI • Post-Quantum Security • Web3 &amp; MCP
           </p>
-<div class="flex flex-wrap items-center gap-2 pt-2">
-<span class="text-label-sm font-label-sm text-outline">Tags:</span>
-<span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Micro-Robotics</span>
-<span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">CAN-FD Bus</span>
-<span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Sensor Fusion</span>
-<span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Low Power RF</span>
-</div>
-</div>
-</div>
-</section>
-<!-- 3. Web3 Interactive Demo Section -->
-<section class="space-y-4" id="web3-demo">
-<div class="flex items-baseline justify-between">
-<div>
-<span class="text-label-sm font-label-sm text-outline uppercase tracking-wider block">Decentralized Protocol Sandbox</span>
-<h2 class="text-headline-md font-headline-md text-primary font-semibold">State Machine Verification</h2>
-</div>
-<span class="text-label-sm font-label-sm text-outline hidden sm:inline-block">EVM / ZK-Rollup</span>
-</div>
-<!-- Minimalist Architectural Web3 Console -->
-<div class="rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 sm:p-6 space-y-6">
-<!-- Header & Network Chip Selector -->
-<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-outline-variant/40">
-<div class="flex items-center space-x-3">
-<div class="w-8 h-8 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
-<span class="material-symbols-outlined text-secondary" data-icon="verified_user">verified_user</span>
-</div>
-<div>
-<h3 class="text-headline-sm font-headline-sm text-primary font-medium">Consensus Verifier v0.9</h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant">Deterministic cryptographic proof auditor</p>
-</div>
-</div>
-<!-- Network Badges -->
-<div class="flex items-center space-x-2 bg-surface-dim p-1 rounded-lg border border-outline-variant/40 self-start sm:self-auto">
-<button class="px-3 py-1 rounded text-label-sm font-label-sm bg-surface-container-high text-primary font-medium border border-outline-variant/50">Ethereum Mainnet</button>
-<button class="px-3 py-1 rounded text-label-sm font-label-sm text-outline hover:text-on-surface transition-colors">Arbitrum One</button>
-</div>
-</div>
-<!-- Interactive Terminal Simulator -->
-<div class="bg-surface-container-lowest rounded-lg border border-outline-variant/40 p-4 font-label-md text-label-sm space-y-3">
-<div class="flex items-center justify-between text-outline pb-2 border-b border-outline-variant/20">
-<span class="flex items-center"><span class="w-1.5 h-1.5 rounded-full bg-secondary mr-2"></span>CONTRACT: 0x9f83...c4B2</span>
-<span>GAS REF: 18.2 GWEI</span>
-</div>
-<div class="space-y-1.5 text-on-surface-variant font-mono">
-<p class="flex justify-between">
-<span class="text-outline">State Root:</span>
-<span class="text-primary truncate ml-2">0x3b1c94d07e8ef6e612ea4c94...</span>
-</p>
-<p class="flex justify-between">
-<span class="text-outline">Merkle Depth:</span>
-<span class="text-on-surface">32 Levels (Poseidon Hash)</span>
-</p>
-<p class="flex justify-between">
-<span class="text-outline">Proof Type:</span>
-<span class="text-secondary">Groth16 SNARK Proof</span>
-</p>
-<p class="flex justify-between">
-<span class="text-outline">Verification Latency:</span>
-<span class="text-on-surface">4.38ms (WASM Engine)</span>
-</p>
-</div>
-</div>
-<!-- Action Area -->
-<div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-2">
-<div class="flex items-center space-x-2 text-label-sm font-label-sm text-outline">
-<span class="material-symbols-outlined text-secondary text-base" data-icon="lock">lock</span>
-<span>Non-custodial, read-only proof synthesis</span>
-</div>
-<!-- Required Connect Wallet Button -->
-<button class="w-full sm:w-auto px-6 py-2.5 rounded-lg bg-primary text-on-primary font-headline-sm text-label-md font-medium hover:bg-primary-container transition-all duration-200 active:scale-95 shadow-sm inline-flex items-center justify-center space-x-2" id="connect-wallet-btn" onclick="this.innerHTML=`<span class=material-symbols-outlined text-sm>check_circle</span><span>0x7a2...5F10 (Connected)</span>`; this.classList.add(`bg-surface-container-high`,`text-primary`,`border`,`border-outline-variant`);">
-<span class="material-symbols-outlined text-base" data-icon="account_balance_wallet">account_balance_wallet</span>
-<span>Connect Wallet</span>
-</button>
-</div>
-</div>
-</section>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] leading-[1.12] tracking-tight text-slate-50">
+            Bridging autonomous software intelligence with physical matter.
+          </h1>
+          <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
+            I am <strong class="text-slate-100 font-semibold">Pelle Nyberg</strong>, Deep Tech Developer, AI &amp; Robotics Innovator, and Founder &amp; CEO of <a href="https://coraxcolab.com" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 underline decoration-emerald-500/40 underline-offset-4">Corax CoLAB</a>. I architect cyber-physical systems spanning hexapod swarm robotics (GAPbot), Edge AI vision, post-quantum cryptography, multi-agent AI, and GreenTech automation.
+          </p>
 
-<!-- Python Backend & Data Engineering Section -->
-<section class="space-y-4" id="python-projects">
-<div class="flex items-baseline justify-between">
-<div>
-<span class="text-label-sm font-label-sm text-outline uppercase tracking-wider block">Backend &amp; Data Infrastructure</span>
-<h2 class="text-headline-md font-headline-md text-primary font-semibold">Python Systems Engineering</h2>
-</div>
-<span class="text-label-sm font-label-sm text-secondary px-2.5 py-0.5 rounded border border-secondary/30 bg-surface-container-high hidden sm:inline-block">Open Source</span>
-</div>
+          <!-- Core Engineering Stack -->
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="px-3 py-1 rounded-full bg-surface border border-border-subtle font-mono text-xs text-slate-200">Python</span>
+            <span class="px-3 py-1 rounded-full bg-surface border border-border-subtle font-mono text-xs text-slate-200">TypeScript</span>
+            <span class="px-3 py-1 rounded-full bg-surface border border-border-subtle font-mono text-xs text-slate-200">C / C++</span>
+            <span class="px-3 py-1 rounded-full bg-surface border border-border-subtle font-mono text-xs text-slate-200">ROS 2</span>
+            <span class="px-3 py-1 rounded-full bg-surface border border-border-subtle font-mono text-xs text-slate-200">PyTorch &amp; Hailo-8</span>
+            <span class="px-3 py-1 rounded-full bg-surface border border-border-subtle font-mono text-xs text-emerald-300">Post-Quantum Crypto</span>
+            <span class="px-3 py-1 rounded-full bg-surface border border-border-subtle font-mono text-xs text-cyan-400">Web3 &amp; MCP</span>
+            <span class="px-3 py-1 rounded-full bg-surface border border-border-subtle font-mono text-xs text-slate-200">Docker &amp; Linux</span>
+          </div>
 
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-  <!-- Python Project 1 -->
-  <div class="rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 space-y-4 hover:border-outline hover:bg-surface-container transition-all duration-300">
-    <div class="flex items-center space-x-3 pb-3 border-b border-outline-variant/30">
-      <div class="w-10 h-10 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
-        <span class="material-symbols-outlined text-secondary" data-icon="schema">schema</span>
-      </div>
-      <div>
-        <h3 class="text-headline-sm font-headline-sm text-primary font-medium">DataStream Processing Engine</h3>
-      </div>
-    </div>
-    <p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
-      A high-throughput ETL pipeline built with Python and Apache Kafka, capable of processing millions of events per second with sub-millisecond latency. Features automatic schema validation and dead-letter queues.
-    </p>
-    <div class="flex flex-wrap gap-2 pt-2">
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Python 3.11</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Kafka</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">FastAPI</span>
-    </div>
-    <div class="pt-2">
-      <a href="https://github.com/PelleNybe/datasets" target="_blank" class="inline-flex items-center text-label-sm font-label-sm text-primary hover:text-secondary transition-colors">
-        <span class="material-symbols-outlined text-sm mr-1">code</span> View on GitHub
-      </a>
-    </div>
-  </div>
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#projects" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-emerald-500 text-obsidian font-display font-semibold text-sm hover:bg-emerald-400 transition-colors shadow-sm">
+              <span>Explore Projects</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span>
+            </a>
+            <a href="https://coraxcolab.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-surface border border-border-subtle text-slate-100 font-display font-medium text-sm hover:border-emerald-500/60 hover:text-emerald-400 transition-colors">
+              <span>Corax CoLAB</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">north_east</span>
+            </a>
+            <a href="https://github.com/PelleNybe" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-surface border border-border-subtle text-slate-100 font-display font-medium text-sm hover:border-cyan-400/60 hover:text-cyan-400 transition-colors">
+              <span>GitHub</span>
+              <span class="material-symbols-outlined text-base" aria-hidden="true">code</span>
+            </a>
+          </div>
+        </div>
 
-  <!-- Python Project 2 -->
-  <div class="rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 space-y-4 hover:border-outline hover:bg-surface-container transition-all duration-300">
-    <div class="flex items-center space-x-3 pb-3 border-b border-outline-variant/30">
-      <div class="w-10 h-10 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
-        <span class="material-symbols-outlined text-secondary" data-icon="memory">memory</span>
-      </div>
-      <div>
-        <h3 class="text-headline-sm font-headline-sm text-primary font-medium">Predictive ML Microservice</h3>
-      </div>
-    </div>
-    <p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
-      A deployed machine learning model serving infrastructure utilizing PyTorch and Docker. Implements A/B testing routing, model versioning, and real-time inference monitoring dashboards.
-    </p>
-    <div class="flex flex-wrap gap-2 pt-2">
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">PyTorch</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Docker</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Redis</span>
-    </div>
-    <div class="pt-2">
-      <a href="https://github.com/PelleNybe/lerobot" target="_blank" class="inline-flex items-center text-label-sm font-label-sm text-primary hover:text-secondary transition-colors">
-        <span class="material-symbols-outlined text-sm mr-1">code</span> View on GitHub
-      </a>
-    </div>
-  </div>
+        <!-- Profile Telemetry Card -->
+        <aside class="lg:col-span-4 rounded-xl border border-border-subtle bg-surface p-5 space-y-4 shadow-xl">
+          <div class="flex items-center justify-between border-b border-border-subtle pb-3">
+            <div class="flex items-center gap-3">
+              <img src="images/logo.png" alt="Corax CoLAB Emblem" class="w-11 h-11 rounded-lg border border-emerald-500/40 object-cover"/>
+              <div>
+                <p class="font-display font-semibold text-sm text-slate-100">Pelle Nyberg (@PelleNybe)</p>
+                <p class="font-mono text-xs text-slate-400">Deep Tech Architect</p>
+              </div>
+            </div>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/15 border border-emerald-500/30 font-mono text-[11px] text-emerald-400">ACTIVE</span>
+          </div>
 
-  <!-- Python Project 3 -->
-  <div class="rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 space-y-4 hover:border-outline hover:bg-surface-container transition-all duration-300">
-    <div class="flex items-center space-x-3 pb-3 border-b border-outline-variant/30">
-      <div class="w-10 h-10 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
-        <span class="material-symbols-outlined text-secondary" data-icon="robot_2">robot_2</span>
-      </div>
-      <div>
-        <h3 class="text-headline-sm font-headline-sm text-primary font-medium">Corax Crypto Autonomous Actor</h3>
-      </div>
-    </div>
-    <p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
-      Enterprise-grade Autonomous Economic Actor by Corax CoLAB. Powered by a 100% Polars-native pipeline for blistering speed and LLM-driven regime-switching. Features self-custodied on-chain settlement.
-    </p>
-    <div class="flex flex-wrap gap-2 pt-2">
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Python</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Polars</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">LLM</span>
-    </div>
-    <div class="pt-2">
-      <a href="https://github.com/PelleNybe/Corax-Crypto-by-CoraxCoLAB" target="_blank" class="inline-flex items-center text-label-sm font-label-sm text-primary hover:text-secondary transition-colors">
-        <span class="material-symbols-outlined text-sm mr-1">code</span> View on GitHub
-      </a>
-    </div>
-  </div>
+          <dl class="space-y-2.5 font-mono text-xs">
+            <div class="flex items-center justify-between">
+              <dt class="text-slate-400">Organization</dt>
+              <dd class="text-slate-100">Corax CoLAB</dd>
+            </div>
+            <div class="flex items-center justify-between">
+              <dt class="text-slate-400">Flagship Systems</dt>
+              <dd class="text-emerald-400">GAP &amp; GAPbot</dd>
+            </div>
+            <div class="flex items-center justify-between">
+              <dt class="text-slate-400">Security Focus</dt>
+              <dd class="text-cyan-400">NIST PQC (ML-KEM / ML-DSA)</dd>
+            </div>
+            <div class="flex items-center justify-between">
+              <dt class="text-slate-400">Domain</dt>
+              <dd class="text-slate-100">Industry 5.0 &amp; GreenTech</dd>
+            </div>
+          </dl>
 
-  <!-- Python Project 4 -->
-  <div class="rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 space-y-4 hover:border-outline hover:bg-surface-container transition-all duration-300">
-    <div class="flex items-center space-x-3 pb-3 border-b border-outline-variant/30">
-      <div class="w-10 h-10 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
-        <span class="material-symbols-outlined text-secondary" data-icon="trending_up">trending_up</span>
+          <div class="pt-2 border-t border-border-subtle flex items-center justify-between text-xs font-mono text-slate-400">
+            <span>33+ Open-Source Repos</span>
+            <a href="https://cryptop.coraxcolab.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 inline-flex items-center gap-1">
+              <span>Crypto P</span>
+              <span class="material-symbols-outlined text-xs" aria-hidden="true">north_east</span>
+            </a>
+          </div>
+        </aside>
       </div>
-      <div>
-        <h3 class="text-headline-sm font-headline-sm text-primary font-medium">Crypto Momentum Detector</h3>
-      </div>
-    </div>
-    <p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
-      A high-performance Streamlit & CLI suite by Corax CoLAB. Features concurrent multi-ticker analysis, ATR-based risk management, and MTF validation. Powered by yfinance and ta.
-    </p>
-    <div class="flex flex-wrap gap-2 pt-2">
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Python</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Streamlit</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Pandas</span>
-    </div>
-    <div class="pt-2">
-      <a href="https://github.com/PelleNybe/crypto-momentum-detector" target="_blank" class="inline-flex items-center text-label-sm font-label-sm text-primary hover:text-secondary transition-colors">
-        <span class="material-symbols-outlined text-sm mr-1">code</span> View on GitHub
-      </a>
-    </div>
-  </div>
+    </section>
 
-  <!-- Python Project 5 -->
-  <div class="rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 space-y-4 hover:border-outline hover:bg-surface-container transition-all duration-300">
-    <div class="flex items-center space-x-3 pb-3 border-b border-outline-variant/30">
-      <div class="w-10 h-10 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
-        <span class="material-symbols-outlined text-secondary" data-icon="precision_manufacturing">precision_manufacturing</span>
+    <!-- 2. GAP Ecosystem & GAPbot Showcase -->
+    <section class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-wider text-emerald-400 block">Cyber-Physical Flagship</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-50">GAP Ecosystem &amp; GAPbot Swarm</h2>
+        </div>
+        <a href="https://github.com/PelleNybe/CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-mono text-xs text-emerald-400 hover:text-emerald-300">
+          <span>View GAPbot Showcase Repo</span>
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+        </a>
       </div>
-      <div>
-        <h3 class="text-headline-sm font-headline-sm text-primary font-medium">PythonRobotics</h3>
-      </div>
-    </div>
-    <p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
-      Python sample codes and textbook for robotics algorithms. Includes various SLAM, navigation, and path planning algorithm implementations used in practical autonomous systems.
-    </p>
-    <div class="flex flex-wrap gap-2 pt-2">
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Python</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Robotics</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Algorithms</span>
-    </div>
-    <div class="pt-2">
-      <a href="https://github.com/PelleNybe/PythonRobotics" target="_blank" class="inline-flex items-center text-label-sm font-label-sm text-primary hover:text-secondary transition-colors">
-        <span class="material-symbols-outlined text-sm mr-1">code</span> View on GitHub
-      </a>
-    </div>
-  </div>
 
-  <!-- Python Project 6 -->
-  <div class="rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 space-y-4 hover:border-outline hover:bg-surface-container transition-all duration-300">
-    <div class="flex items-center space-x-3 pb-3 border-b border-outline-variant/30">
-      <div class="w-10 h-10 rounded-lg bg-surface-container-high border border-outline-variant flex items-center justify-center">
-        <span class="material-symbols-outlined text-secondary" data-icon="account_balance">account_balance</span>
-      </div>
-      <div>
-        <h3 class="text-headline-sm font-headline-sm text-primary font-medium">Accounting by Corax CoLAB</h3>
-      </div>
-    </div>
-    <p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
-      Free and Open Source Enterprise Resource Planning (ERP) written in Python. A complete, robust suite managing everything from ledgers to robust data integrity.
-    </p>
-    <div class="flex flex-wrap gap-2 pt-2">
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Python</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">ERP</span>
-      <span class="text-label-sm font-label-sm px-2 py-0.5 rounded bg-surface-dim border border-outline-variant/40 text-on-surface">Finance</span>
-    </div>
-    <div class="pt-2">
-      <a href="https://github.com/PelleNybe/Accounting-by-Corax-CoLAB" target="_blank" class="inline-flex items-center text-label-sm font-label-sm text-primary hover:text-secondary transition-colors">
-        <span class="material-symbols-outlined text-sm mr-1">code</span> View on GitHub
-      </a>
-    </div>
-  </div>
+      <div id="gapbot-3d-container" class="rounded-xl border border-border-subtle bg-surface overflow-hidden shadow-2xl">
+        <!-- Viewport Status HUD -->
+        <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-3 border-b border-border-subtle bg-surface-elevated/80">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+            <span id="gapbot-status-label" class="font-mono text-xs text-slate-100">SYS.MODE: SWARM ROBOTICS · CBBA CONSENSUS</span>
+          </div>
+          <span id="gapbot-mode-badge" class="font-mono text-xs px-2.5 py-0.5 rounded bg-obsidian border border-border-subtle text-cyan-400">
+            ROS 2 · HAILO-8 EDGE AI
+          </span>
+        </div>
 
-</div>
-</section>
+        <!-- Visual Presentation Stage -->
+        <div class="relative w-full h-72 sm:h-[26rem] bg-obsidian tech-grid-bg flex items-center justify-center overflow-hidden">
+          <img id="gapbot-showcase-img" src="images/swarm-gapbot-fisheye-group.jpg" alt="GAPbot autonomous hexapod swarm deployment in field environment" class="w-full h-full object-cover opacity-90 transition-opacity duration-300"/>
+          <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent pointer-events-none"></div>
 
-<!-- 4. Insights / Technical Writing Section -->
-<section class="space-y-6" id="insights">
-<div class="flex items-baseline justify-between border-b border-outline-variant/30 pb-3">
-<div>
-<span class="text-label-sm font-label-sm text-outline uppercase tracking-wider block">Thought Leadership &amp; Case Studies</span>
-<h2 class="text-headline-md font-headline-md text-primary font-semibold">Architectural Insights</h2>
-</div>
-<a class="text-label-sm font-label-sm text-secondary hover:underline flex items-center" href="#contact-section">
-<span>RSS Feed</span>
-<span class="material-symbols-outlined text-sm ml-1" data-icon="rss_feed">rss_feed</span>
-</a>
-</div>
-<!-- Feature Cards Grid (Required id=blog-grid) -->
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="blog-grid">
-<!-- Article Card 1 -->
-<article class="feature-card flex flex-col justify-between rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 hover:border-outline hover:bg-surface-container transition-all duration-300 group">
-<div class="space-y-3">
-<div class="flex items-center justify-between text-label-sm font-label-sm text-outline">
-<span class="text-secondary font-medium">Hardware &amp; Embedded</span>
-<span>May 2024</span>
-</div>
-<h3 class="text-headline-sm font-headline-sm text-primary font-semibold group-hover:text-secondary transition-colors duration-200 leading-snug">
-              Architecting Sub-Millisecond Telemetry for Autonomous Micro-Rovers
-            </h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
-              How we redesigned SPI and direct memory access pipelines on bare-metal ARM Cortex to eliminate jitter in mission-critical SLAM odometry.
+          <!-- Caption & Mode Controls Overlay -->
+          <div class="absolute bottom-4 left-4 right-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <p id="gapbot-caption" class="text-xs sm:text-sm text-slate-200 bg-obsidian/85 backdrop-blur-md px-3.5 py-2 rounded-lg border border-border-subtle max-w-xl">
+              Autonomous hexapod swarm coordinating inspection and resource optimization across unstructured environments via ROS 2 and CBBA task allocation.
             </p>
-</div>
-<div class="pt-5 mt-4 border-t border-outline-variant/30 flex items-center justify-between text-label-sm font-label-sm text-outline">
-<span class="flex items-center">
-<span class="material-symbols-outlined text-sm mr-1" data-icon="schedule">schedule</span>
-              5 min read
+            <div role="group" aria-label="GAP ecosystem views" class="inline-flex flex-wrap items-center gap-1.5 bg-obsidian/90 backdrop-blur-md p-1.5 rounded-lg border border-border-subtle self-start sm:self-auto">
+              <button type="button" data-gap-mode="swarm" aria-pressed="true" class="px-3 py-1 rounded text-xs font-mono bg-emerald-500 text-obsidian font-semibold transition-colors">Swarm Robotics</button>
+              <button type="button" data-gap-mode="bridge" aria-pressed="false" class="px-3 py-1 rounded text-xs font-mono text-slate-300 hover:text-slate-100 transition-colors">GAP IoT Bridge</button>
+              <button type="button" data-gap-mode="security" aria-pressed="false" class="px-3 py-1 rounded text-xs font-mono text-slate-300 hover:text-slate-100 transition-colors">Enterprise Security</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real Metrics & Architecture Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 divide-x divide-y sm:divide-y-0 divide-border-subtle border-t border-border-subtle bg-surface">
+          <div class="p-4">
+            <span class="font-mono text-[11px] uppercase text-slate-400 block">Edge Vision</span>
+            <span class="font-display font-semibold text-base sm:text-lg text-slate-50 mt-0.5 block">YOLOv8-Seg / Hailo-8</span>
+            <span class="text-xs text-slate-400">Sub-15ms inference</span>
+          </div>
+          <div class="p-4">
+            <span class="font-mono text-[11px] uppercase text-slate-400 block">Swarm Consensus</span>
+            <span class="font-display font-semibold text-base sm:text-lg text-slate-50 mt-0.5 block">ROS 2 + CBBA</span>
+            <span class="text-xs text-slate-400">Decentralized auction</span>
+          </div>
+          <div class="p-4">
+            <span class="font-mono text-[11px] uppercase text-slate-400 block">Telemetry Security</span>
+            <span class="font-display font-semibold text-base sm:text-lg text-cyan-400 mt-0.5 block">ML-KEM-768</span>
+            <span class="text-xs text-slate-400">Post-Quantum MQTT</span>
+          </div>
+          <div class="p-4">
+            <span class="font-mono text-[11px] uppercase text-slate-400 block">Resource Impact</span>
+            <span class="font-display font-semibold text-base sm:text-lg text-emerald-400 mt-0.5 block">30–50% Savings</span>
+            <span class="text-xs text-slate-400">GreenTech &amp; EUDR</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Post-Quantum & Web3 Verification Sandbox -->
+    <section id="web3-demo" class="space-y-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-wider text-cyan-400 block">Cryptographic &amp; On-Chain Infrastructure</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-50">Post-Quantum &amp; Web3 Verification Sandbox</h2>
+        </div>
+        <span class="font-mono text-xs text-slate-400">QAegis · PQ-Edge-Bridge · Crypto-MCP</span>
+      </div>
+
+      <div class="rounded-xl border border-border-subtle bg-surface p-5 sm:p-6 space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-border-subtle">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-subtle flex items-center justify-center">
+              <span class="material-symbols-outlined text-emerald-400" aria-hidden="true">verified_user</span>
+            </div>
+            <div>
+              <h3 class="font-display font-semibold text-base text-slate-100">Attestation &amp; Proof Console</h3>
+              <p class="text-xs text-slate-400">Inspect PQC edge telemetry or EVM settlement targets</p>
+            </div>
+          </div>
+
+          <div role="group" aria-label="Verification protocol selector" class="inline-flex flex-wrap items-center gap-1.5 bg-obsidian p-1 rounded-lg border border-border-subtle self-start sm:self-auto">
+            <button type="button" data-protocol-mode="pqc" aria-pressed="true" class="px-3 py-1 rounded text-xs font-mono bg-emerald-500 text-obsidian font-semibold transition-colors">PQC ML-KEM-768</button>
+            <button type="button" data-protocol-mode="ethereum" aria-pressed="false" class="px-3 py-1 rounded text-xs font-mono text-slate-300 hover:text-slate-100 transition-colors">Ethereum Mainnet</button>
+            <button type="button" data-protocol-mode="arbitrum" aria-pressed="false" class="px-3 py-1 rounded text-xs font-mono text-slate-300 hover:text-slate-100 transition-colors">Arbitrum One</button>
+          </div>
+        </div>
+
+        <div class="bg-obsidian rounded-lg border border-border-subtle p-4 font-mono text-xs space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-slate-400 pb-2 border-b border-border-subtle/60">
+            <span class="inline-flex items-center gap-2 text-slate-200">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span id="proto-target">SIDECAR: pq-edge-bridge (MQTT + ROS 2/DDS)</span>
             </span>
-<span class="text-primary font-medium flex items-center group-hover:translate-x-1 transition-transform duration-200">
-              Read <span class="material-symbols-outlined text-sm ml-0.5" data-icon="arrow_forward">arrow_forward</span>
-</span>
-</div>
-</article>
-<!-- Article Card 2 -->
-<article class="feature-card flex flex-col justify-between rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 hover:border-outline hover:bg-surface-container transition-all duration-300 group">
-<div class="space-y-3">
-<div class="flex items-center justify-between text-label-sm font-label-sm text-outline">
-<span class="text-secondary font-medium">Distributed Systems</span>
-<span>Mar 2024</span>
-</div>
-<h3 class="text-headline-sm font-headline-sm text-primary font-semibold group-hover:text-secondary transition-colors duration-200 leading-snug">
-              Pragmatic Zero-Knowledge: Scaling State Verification Without Overhead
-            </h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
-              Analyzing memory footprints and proof computation bottlenecks in recursive SNARK verification algorithms across lightweight clients.
+            <span id="proto-network-meta" class="text-cyan-400">NIST FIPS 203 / 204</span>
+          </div>
+          <div class="space-y-2">
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-400">Audit / State Root</span>
+              <span id="proto-state" class="text-slate-100 truncate">0x8f4e21a9b7d03c61e4109a...qrng-merkle</span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-400">Cryptographic Suite</span>
+              <span id="proto-proof" class="text-emerald-400 text-right">ML-KEM-768 + ML-DSA-65 + AES-256-GCM</span>
+            </div>
+            <div class="flex justify-between gap-4">
+              <span class="text-slate-400">Verification Latency</span>
+              <span id="proto-latency" class="text-slate-100 text-right">1.84ms (Edge Sidecar)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pt-1">
+          <div class="flex items-center gap-2 font-mono text-xs text-slate-400">
+            <span class="material-symbols-outlined text-emerald-400 text-base" aria-hidden="true">lock</span>
+            <span id="wallet-session-status">Non-custodial, read-only verification session</span>
+          </div>
+          <button id="connect-wallet-btn" type="button" aria-pressed="false" class="w-full sm:w-auto px-5 py-2.5 rounded-lg bg-emerald-500 text-obsidian font-display font-semibold text-sm hover:bg-emerald-400 inline-flex items-center justify-center gap-2 shadow-sm">
+            <span class="material-symbols-outlined text-base" aria-hidden="true">account_balance_wallet</span>
+            <span>Connect Wallet</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Featured Open-Source Projects -->
+    <section id="projects" class="space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-wider text-emerald-400 block">Open Source &amp; R&amp;D</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-50">Featured Engineering Repositories</h2>
+        </div>
+        <span id="projects-count" class="font-mono text-xs text-slate-400">Showing 8 of 8 featured projects</span>
+      </div>
+
+      <!-- Category Filter Controls -->
+      <div role="group" aria-label="Filter projects by domain" class="flex flex-wrap gap-2">
+        <button type="button" data-project-filter="all" aria-pressed="true" class="px-3.5 py-1.5 rounded-full text-xs font-mono bg-emerald-500 text-obsidian font-semibold transition-colors">All</button>
+        <button type="button" data-project-filter="quantum" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-xs font-mono bg-surface border border-border-subtle text-slate-300 hover:border-emerald-500/60 transition-colors">Quantum &amp; PQC</button>
+        <button type="button" data-project-filter="ai" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-xs font-mono bg-surface border border-border-subtle text-slate-300 hover:border-emerald-500/60 transition-colors">AI &amp; Agents</button>
+        <button type="button" data-project-filter="robotics" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-xs font-mono bg-surface border border-border-subtle text-slate-300 hover:border-emerald-500/60 transition-colors">Robotics &amp; IoT</button>
+        <button type="button" data-project-filter="fintech" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-xs font-mono bg-surface border border-border-subtle text-slate-300 hover:border-emerald-500/60 transition-colors">FinTech &amp; Web3</button>
+        <button type="button" data-project-filter="devtools" aria-pressed="false" class="px-3.5 py-1.5 rounded-full text-xs font-mono bg-surface border border-border-subtle text-slate-300 hover:border-emerald-500/60 transition-colors">DevTools</button>
+      </div>
+
+      <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 1. Crypto MCP Server -->
+        <article data-category="fintech ai" class="project-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 space-y-4 hover:border-emerald-500/60">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-subtle flex items-center justify-center">
+                  <span class="material-symbols-outlined text-emerald-400" aria-hidden="true">hub</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-semibold text-lg text-slate-100">Crypto MCP Server</h3>
+                  <span class="font-mono text-[11px] text-cyan-400">TypeScript · ★ 13</span>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">FinTech &amp; AI</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Autonomous hedge fund AI orchestrator with Multi-Agent Consensus (Gemini, Claude, OpenAI), Proof-of-Brain logging, CCXT exchange execution, and Freqtrade integration.
             </p>
-</div>
-<div class="pt-5 mt-4 border-t border-outline-variant/30 flex items-center justify-between text-label-sm font-label-sm text-outline">
-<span class="flex items-center">
-<span class="material-symbols-outlined text-sm mr-1" data-icon="schedule">schedule</span>
-              8 min read
-            </span>
-<span class="text-primary font-medium flex items-center group-hover:translate-x-1 transition-transform duration-200">
-              Read <span class="material-symbols-outlined text-sm ml-0.5" data-icon="arrow_forward">arrow_forward</span>
-</span>
-</div>
-</article>
-<!-- Article Card 3 -->
-<article class="feature-card flex flex-col justify-between rounded-xl border border-outline-variant/60 bg-surface-container-low p-5 hover:border-outline hover:bg-surface-container transition-all duration-300 group">
-<div class="space-y-3">
-<div class="flex items-center justify-between text-label-sm font-label-sm text-outline">
-<span class="text-secondary font-medium">Interface Design</span>
-<span>Jan 2024</span>
-</div>
-<h3 class="text-headline-sm font-headline-sm text-primary font-semibold group-hover:text-secondary transition-colors duration-200 leading-snug">
-              Design Systems for High-Density Technical Dashboards
-            </h3>
-<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
-              Principles for laying out dense real-time observability telemetry without inducing cognitive overload in fast-paced operational theaters.
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">TypeScript</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">MCP</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Web3 &amp; CCXT</span>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-border-subtle/70 flex items-center justify-between text-xs font-mono">
+            <a href="https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>View on GitHub</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+            </a>
+            <a href="https://coraxcolab.com" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-slate-200">coraxcolab.com</a>
+          </div>
+        </article>
+
+        <!-- 2. QAegis -->
+        <article data-category="quantum ai" class="project-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 space-y-4 hover:border-emerald-500/60">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-subtle flex items-center justify-center">
+                  <span class="material-symbols-outlined text-cyan-400" aria-hidden="true">shield_lock</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-semibold text-lg text-slate-100">QAegis</h3>
+                  <span class="font-mono text-[11px] text-cyan-400">Python · Quantum Edge AI</span>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Quantum &amp; PQC</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Quantum-secured autonomous Edge-AI platform unifying NIST Post-Quantum Cryptography (ML-KEM/ML-DSA/SLH-DSA), adaptive AI firewalls, QRNG Merkle audit logs, and federated QAOA optimization.
             </p>
-</div>
-<div class="pt-5 mt-4 border-t border-outline-variant/30 flex items-center justify-between text-label-sm font-label-sm text-outline">
-<span class="flex items-center">
-<span class="material-symbols-outlined text-sm mr-1" data-icon="schedule">schedule</span>
-              4 min read
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Python</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">ML-KEM / ML-DSA</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">QRNG</span>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-border-subtle/70 flex items-center justify-between text-xs font-mono">
+            <a href="https://github.com/PelleNybe/qaegis" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>View on GitHub</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+            </a>
+            <a href="https://pellenybe.github.io/qaegis" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-slate-200">Live Docs</a>
+          </div>
+        </article>
+
+        <!-- 3. PQ-Edge-Bridge -->
+        <article data-category="quantum robotics" class="project-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 space-y-4 hover:border-emerald-500/60">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-subtle flex items-center justify-center">
+                  <span class="material-symbols-outlined text-emerald-400" aria-hidden="true">router</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-semibold text-lg text-slate-100">PQ-Edge-Bridge</h3>
+                  <span class="font-mono text-[11px] text-cyan-400">Python · MQTT &amp; ROS 2</span>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Robotics &amp; PQC</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Drop-in Post-Quantum Cryptography telemetry sidecar for Edge, IoT, and robotics over MQTT and ROS 2/DDS with ML-KEM-768, ML-DSA-65, AES-256-GCM, and offline SQLite store-and-forward.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">MQTT</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">ROS 2 / DDS</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">ML-KEM-768</span>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-border-subtle/70 flex items-center justify-between text-xs font-mono">
+            <a href="https://github.com/PelleNybe/pq-edge-bridge" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>View on GitHub</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+            </a>
+            <span class="text-slate-400">Edge Sidecar</span>
+          </div>
+        </article>
+
+        <!-- 4. HiveMind Predictor -->
+        <article data-category="ai" class="project-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 space-y-4 hover:border-emerald-500/60">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-subtle flex items-center justify-center">
+                  <span class="material-symbols-outlined text-cyan-400" aria-hidden="true">psychology</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-semibold text-lg text-slate-100">HiveMind Predictor</h3>
+                  <span class="font-mono text-[11px] text-cyan-400">Python · GraphRAG</span>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">AI &amp; Agents</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Universal swarm intelligence engine simulating parallel social universes with multi-agent LLM models, GraphRAG, D3.js real-time telemetry, and interchangeable Ollama/Groq/OpenAI backends.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Python</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">GraphRAG</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">D3.js</span>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-border-subtle/70 flex items-center justify-between text-xs font-mono">
+            <a href="https://github.com/PelleNybe/Hivemind-Predictor" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>View on GitHub</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+            </a>
+            <span class="text-slate-400">Swarm Simulation</span>
+          </div>
+        </article>
+
+        <!-- 5. Agent-Commit Tracker -->
+        <article data-category="devtools ai" class="project-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 space-y-4 hover:border-emerald-500/60">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-subtle flex items-center justify-center">
+                  <span class="material-symbols-outlined text-emerald-400" aria-hidden="true">fact_check</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-semibold text-lg text-slate-100">Agent-Commit Tracker</h3>
+                  <span class="font-mono text-[11px] text-cyan-400">Python · GitHub App</span>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">DevTools</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Autonomous GitHub App delivering zero-config AI agent detection, blast radius summaries, categorized risk alerts, and automated diff auditing directly in Pull Requests.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Python</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">GitHub App</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">AI Auditing</span>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-border-subtle/70 flex items-center justify-between text-xs font-mono">
+            <a href="https://github.com/PelleNybe/agent-commit-tracker" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>View on GitHub</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+            </a>
+            <a href="agent-commit-tracker/index.html" class="text-cyan-400 hover:text-cyan-300">Product Page</a>
+          </div>
+        </article>
+
+        <!-- 6. CBOM Guard -->
+        <article data-category="quantum devtools" class="project-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 space-y-4 hover:border-emerald-500/60">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-subtle flex items-center justify-center">
+                  <span class="material-symbols-outlined text-cyan-400" aria-hidden="true">security</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-semibold text-lg text-slate-100">CBOM Guard</h3>
+                  <span class="font-mono text-[11px] text-cyan-400">Python · CycloneDX 1.6</span>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Security</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Automated Post-Quantum Cryptography AST code scanner, CycloneDX 1.6 Cryptographic Bill of Materials generator, SARIF 2.1.0 exporter, and GitHub PR remediation bot.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">AST Scanner</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">CycloneDX 1.6</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">SARIF 2.1.0</span>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-border-subtle/70 flex items-center justify-between text-xs font-mono">
+            <a href="https://github.com/PelleNybe/cbom-guard" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>View on GitHub</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+            </a>
+            <span class="text-slate-400">Compliance-as-Code</span>
+          </div>
+        </article>
+
+        <!-- 7. PostPilot -->
+        <article data-category="devtools ai" class="project-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 space-y-4 hover:border-emerald-500/60">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-subtle flex items-center justify-center">
+                  <span class="material-symbols-outlined text-emerald-400" aria-hidden="true">rocket_launch</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-semibold text-lg text-slate-100">PostPilot</h3>
+                  <span class="font-mono text-[11px] text-cyan-400">TypeScript · Temporal</span>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Platform</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Open-source audience growth engine built with Next.js, NestJS, and Temporal. Supports 30+ social and Web3/Fediverse platforms, AI workflows, and white-label headless REST APIs.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Next.js</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">NestJS</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Temporal</span>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-border-subtle/70 flex items-center justify-between text-xs font-mono">
+            <a href="https://github.com/PelleNybe/Post-Pilot" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>View on GitHub</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+            </a>
+            <span class="text-slate-400">Multi-Tenant SaaS</span>
+          </div>
+        </article>
+
+        <!-- 8. Crypto P's Crypto Fortune Teller -->
+        <article data-category="fintech" class="project-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 space-y-4 hover:border-emerald-500/60">
+          <div class="space-y-3">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-subtle flex items-center justify-center">
+                  <span class="material-symbols-outlined text-cyan-400" aria-hidden="true">trending_up</span>
+                </div>
+                <div>
+                  <h3 class="font-display font-semibold text-lg text-slate-100">Crypto P's Crypto Fortune Teller</h3>
+                  <span class="font-mono text-[11px] text-cyan-400">Python · Prophet / LSTM</span>
+                </div>
+              </div>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">FinTech</span>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              AI-powered market analytics suite combining Prophet, LSTM, and ARIMA forecasting with real-time CCXT exchange feeds, Freqtrade bot control, and interactive strategy backtesting.
+            </p>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Prophet / LSTM</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Freqtrade</span>
+              <span class="font-mono text-[11px] px-2 py-0.5 rounded bg-obsidian border border-border-subtle text-slate-300">Streamlit</span>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-border-subtle/70 flex items-center justify-between text-xs font-mono">
+            <a href="https://github.com/PelleNybe/CryptoPsCryptoFortuneTeller" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>View on GitHub</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">north_east</span>
+            </a>
+            <a href="https://cryptop.coraxcolab.com" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300">Live App</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Architectural Insights (Blog Articles) -->
+    <section id="insights" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 border-b border-border-subtle pb-4">
+        <div>
+          <span class="font-mono text-xs uppercase tracking-wider text-cyan-400 block">Technical Notes &amp; Architecture</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-50">Architectural Insights</h2>
+        </div>
+        <a href="blogs.json" class="font-mono text-xs text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1.5">
+          <span>Feed Index (JSON)</span>
+          <span class="material-symbols-outlined text-sm" aria-hidden="true">data_object</span>
+        </a>
+      </div>
+
+      <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="feature-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 hover:border-emerald-500/60 group">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between font-mono text-xs text-slate-400">
+              <span class="text-emerald-400 font-medium">Edge AI</span>
+              <span>2024-03-15</span>
+            </div>
+            <h3 class="font-display font-semibold text-lg text-slate-100 group-hover:text-emerald-400 transition-colors leading-snug">
+              <a href="blogs_out/yolov8-hailo8l-optimization.html">Optimizing YOLOv8-Seg for Hailo-8L Edge Accelerators</a>
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              A deep dive into how we achieved ultra-low latency inference for the GAPbot vision system without compromising on segmentation accuracy.
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-border-subtle/70 flex items-center justify-between font-mono text-xs text-slate-400">
+            <span class="inline-flex items-center gap-1">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">schedule</span>
+              <span>3 min</span>
             </span>
-<span class="text-primary font-medium flex items-center group-hover:translate-x-1 transition-transform duration-200">
-              Read <span class="material-symbols-outlined text-sm ml-0.5" data-icon="arrow_forward">arrow_forward</span>
-</span>
-</div>
-</article>
-</div>
-</section>
-<!-- 5. Refined Contact & Footer Section -->
-<footer class="pt-8 border-t border-outline-variant/40 space-y-8" id="contact-section">
-<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6">
-<div>
-<h3 class="text-headline-md font-headline-md text-primary font-semibold">Initiate Collaboration</h3>
-<p class="text-body-md font-body-md text-on-surface-variant mt-1">Available for technical advising, core architectural contracts, and leadership retainers.</p>
-</div>
-<a class="px-5 py-2.5 rounded-lg bg-surface-container border border-outline-variant text-primary font-label-md text-label-md hover:border-secondary hover:text-secondary transition-all duration-200 active:scale-95 inline-flex items-center space-x-2" href="mailto:pelle@nyberg.dev">
-<span class="material-symbols-outlined text-base" data-icon="mail">mail</span>
-<span>pelle@nyberg.dev</span>
-</a>
-</div>
-<!-- Social & Professional Links -->
-<div class="flex flex-wrap items-center justify-between gap-4 pt-4 text-label-sm font-label-sm text-outline">
-<div class="flex items-center space-x-6">
-<a class="hover:text-primary transition-colors flex items-center space-x-1" href="https://github.com" rel="noreferrer" target="_blank">
-<span>GitHub</span>
-</a>
-<a class="hover:text-primary transition-colors flex items-center space-x-1" href="https://x.com" rel="noreferrer" target="_blank">
-<span>X (Twitter)</span>
-</a>
-<a class="hover:text-primary transition-colors flex items-center space-x-1" href="https://linkedin.com" rel="noreferrer" target="_blank">
-<span>LinkedIn</span>
-</a>
-</div>
-<p>© 2024 Pelle Nyberg. Quiet luxury engineering &amp; digital artifacts.</p>
-</div>
-</footer>
-</main>
-<!-- Shared Component: BottomNavBar (Mobile-First Shell) -->
-<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface/90 dark:bg-surface/90 backdrop-blur-lg border-t border-outline-variant/30 md:hidden">
-<!-- Tab 1: Overview (Active) -->
-<a class="flex flex-col items-center justify-center text-primary dark:text-primary font-medium py-1 active:scale-95 transition-transform duration-150" href="#">
-<span class="material-symbols-outlined text-xl" data-icon="grid_view" data-weight="fill" style="font-variation-settings: FILL 1;">grid_view</span>
-<span class="text-label-sm font-label-sm mt-0.5">Overview</span>
-</a>
-<!-- Tab 2: Projects -->
-<a class="flex flex-col items-center justify-center text-outline dark:text-outline py-1 hover:text-on-surface dark:hover:text-on-surface transition-colors duration-150 active:scale-95 transition-transform duration-150" href="#gapbot-3d-container">
-<span class="material-symbols-outlined text-xl" data-icon="deployed_code">deployed_code</span>
-<span class="text-label-sm font-label-sm mt-0.5">Projects</span>
-</a>
-<!-- Tab 3: Insights -->
-<a class="flex flex-col items-center justify-center text-outline dark:text-outline py-1 hover:text-on-surface dark:hover:text-on-surface transition-colors duration-150 active:scale-95 transition-transform duration-150" href="#insights">
-<span class="material-symbols-outlined text-xl" data-icon="article">article</span>
-<span class="text-label-sm font-label-sm mt-0.5">Insights</span>
-</a>
-<!-- Tab 4: Contact -->
-<a class="flex flex-col items-center justify-center text-outline dark:text-outline py-1 hover:text-on-surface dark:hover:text-on-surface transition-colors duration-150 active:scale-95 transition-transform duration-150" href="#contact-section">
-<span class="material-symbols-outlined text-xl" data-icon="mail">mail</span>
-<span class="text-label-sm font-label-sm mt-0.5">Contact</span>
-</a>
-</nav>
-<script src="app.js"></script>
+            <a href="blogs_out/yolov8-hailo8l-optimization.html" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>Read Article</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="feature-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 hover:border-emerald-500/60 group">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between font-mono text-xs text-slate-400">
+              <span class="text-emerald-400 font-medium">Robotics</span>
+              <span>2024-02-28</span>
+            </div>
+            <h3 class="font-display font-semibold text-lg text-slate-100 group-hover:text-emerald-400 transition-colors leading-snug">
+              <a href="blogs_out/swarm-consensus-cbba.html">Swarm Consensus: Beyond Basic Algorithms</a>
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Exploring our custom implementation of the Consensus-Based Bundle Algorithm (CBBA) for decentralized task allocation among multiple GAPbot units.
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-border-subtle/70 flex items-center justify-between font-mono text-xs text-slate-400">
+            <span class="inline-flex items-center gap-1">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">schedule</span>
+              <span>3 min</span>
+            </span>
+            <a href="blogs_out/swarm-consensus-cbba.html" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>Read Article</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="feature-card flex flex-col justify-between rounded-xl border border-border-subtle bg-surface p-5 hover:border-emerald-500/60 group">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between font-mono text-xs text-slate-400">
+              <span class="text-emerald-400 font-medium">Security</span>
+              <span>2024-02-10</span>
+            </div>
+            <h3 class="font-display font-semibold text-lg text-slate-100 group-hover:text-emerald-400 transition-colors leading-snug">
+              <a href="blogs_out/pqc-mqtt-integration.html">Integrating Post-Quantum Cryptography in MQTT</a>
+            </h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Why we are future-proofing our IoT communications now, and how we implemented PQC algorithms to secure the GAP platform data streams.
+            </p>
+          </div>
+          <div class="pt-4 mt-4 border-t border-border-subtle/70 flex items-center justify-between font-mono text-xs text-slate-400">
+            <span class="inline-flex items-center gap-1">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">schedule</span>
+              <span>3 min</span>
+            </span>
+            <a href="blogs_out/pqc-mqtt-integration.html" class="text-emerald-400 hover:text-emerald-300 inline-flex items-center gap-1">
+              <span>Read Article</span>
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Contact & Footer -->
+    <footer id="contact-section" class="pt-10 border-t border-border-subtle space-y-8">
+      <div class="rounded-xl border border-border-subtle bg-surface p-6 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-6">
+        <div class="space-y-1">
+          <h2 class="font-display font-bold text-xl sm:text-2xl text-slate-50">Build with Corax CoLAB</h2>
+          <p class="text-sm text-slate-300">Open to cyber-physical R&amp;D partnerships, post-quantum security architecture, and autonomous Edge AI systems.</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="https://coraxcolab.com" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg bg-emerald-500 text-obsidian font-display font-semibold text-sm hover:bg-emerald-400 transition-colors inline-flex items-center gap-1.5">
+            <span>Visit Corax CoLAB</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">north_east</span>
+          </a>
+          <a href="https://www.linkedin.com/in/pellenyberg/" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg bg-obsidian border border-border-subtle text-slate-100 font-display font-medium text-sm hover:border-cyan-400/60 hover:text-cyan-400 transition-colors inline-flex items-center gap-1.5">
+            <span>LinkedIn</span>
+            <span class="material-symbols-outlined text-base" aria-hidden="true">person</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-slate-400 pb-4">
+        <div class="flex flex-wrap items-center gap-5">
+          <a href="https://github.com/PelleNybe" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">GitHub</a>
+          <a href="https://www.linkedin.com/in/pellenyberg/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">LinkedIn</a>
+          <a href="https://coraxcolab.com" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">Corax CoLAB</a>
+          <a href="https://cryptop.coraxcolab.com" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">Crypto P</a>
+          <a href="agent-commit-tracker/index.html" class="hover:text-emerald-400 transition-colors">Agent-Commit Tracker</a>
+        </div>
+        <p>© <span id="year">2026</span> Pelle Nyberg · Corax CoLAB</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav aria-label="Mobile navigation" class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-2 bg-obsidian/95 backdrop-blur-lg border-t border-border-subtle md:hidden">
+    <a href="#overview" data-nav-link class="flex flex-col items-center justify-center text-emerald-400 py-1">
+      <span class="material-symbols-outlined text-xl" aria-hidden="true">grid_view</span>
+      <span class="font-mono text-[10px] mt-0.5">Overview</span>
+    </a>
+    <a href="#gapbot-3d-container" data-nav-link class="flex flex-col items-center justify-center text-slate-400 hover:text-emerald-400 py-1">
+      <span class="material-symbols-outlined text-xl" aria-hidden="true">smart_toy</span>
+      <span class="font-mono text-[10px] mt-0.5">GAPbot</span>
+    </a>
+    <a href="#projects" data-nav-link class="flex flex-col items-center justify-center text-slate-400 hover:text-emerald-400 py-1">
+      <span class="material-symbols-outlined text-xl" aria-hidden="true">deployed_code</span>
+      <span class="font-mono text-[10px] mt-0.5">Projects</span>
+    </a>
+    <a href="#insights" data-nav-link class="flex flex-col items-center justify-center text-slate-400 hover:text-emerald-400 py-1">
+      <span class="material-symbols-outlined text-xl" aria-hidden="true">article</span>
+      <span class="font-mono text-[10px] mt-0.5">Insights</span>
+    </a>
+  </nav>
+
+  <script src="app.js"></script>
 </body>
 </html>

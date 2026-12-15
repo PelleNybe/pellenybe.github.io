@@ -1,13 +1,15 @@
 const fs = require('fs');
-const { minify } = require('html-minifier-terser');
 const path = require('path');
+const { minify } = require('html-minifier-terser');
+const CleanCSS = require('clean-css');
+const { minify: terserMinify } = require('terser');
 
 function copyDirSync(src, dest) {
   if (!fs.existsSync(dest)) {
     fs.mkdirSync(dest, { recursive: true });
   }
   const entries = fs.readdirSync(src, { withFileTypes: true });
-  for (let entry of entries) {
+  for (const entry of entries) {
     const srcPath = path.join(src, entry.name);
     const destPath = path.join(dest, entry.name);
     if (entry.isDirectory()) {
@@ -18,11 +20,25 @@ function copyDirSync(src, dest) {
   }
 }
 
-const CleanCSS = require('clean-css');
-const { minify: terserMinify } = require('terser');
+function copyFileIfExists(fileName) {
+  if (fs.existsSync(fileName)) {
+    fs.copyFileSync(fileName, path.join('dist', fileName));
+    console.log(`${fileName} copied.`);
+  }
+}
+
+function copyDirIfExists(dirName) {
+  if (fs.existsSync(dirName)) {
+    copyDirSync(dirName, path.join('dist', dirName));
+    console.log(`${dirName} copied.`);
+  }
+}
 
 async function minifyFiles() {
   try {
+    fs.rmSync('dist', { recursive: true, force: true });
+    fs.mkdirSync('dist', { recursive: true });
+
     // 1. Minify HTML
     const html = fs.readFileSync('index.html', 'utf8');
     const minifiedHtml = await minify(html, {
@@ -36,8 +52,11 @@ async function minifyFiles() {
 
     // 2. Minify CSS
     const css = fs.readFileSync('styles.css', 'utf8');
-    const minifiedCss = new CleanCSS().minify(css).styles;
-    fs.writeFileSync('dist/styles.css', minifiedCss);
+    const cssResult = new CleanCSS().minify(css);
+    if (cssResult.errors && cssResult.errors.length > 0) {
+      throw new Error(`CSS minification failed: ${cssResult.errors.join('; ')}`);
+    }
+    fs.writeFileSync('dist/styles.css', cssResult.styles);
     console.log('CSS minified.');
 
     // 3. Minify JS
@@ -46,49 +65,18 @@ async function minifyFiles() {
     fs.writeFileSync('dist/app.js', minifiedJs.code);
     console.log('JS minified.');
 
-    // Copy images
-    if (fs.existsSync('images')) {
-      copyDirSync('images', 'dist/images');
-      console.log('Images copied.');
+    // 4. Copy static directories and files
+    copyDirIfExists('images');
+    copyDirIfExists('blogs_out');
+    copyDirIfExists('agent-commit-tracker');
+
+    for (const file of ['blogs.json', 'manifest.json', 'robots.txt', 'sitemap.xml', 'sw.js']) {
+      copyFileIfExists(file);
     }
-
-    // Copy worker.js
-    if (fs.existsSync('worker.js')) {
-      fs.copyFileSync('worker.js', 'dist/worker.js');
-      console.log('Worker.js copied.');
-    }
-
-    // Copy search_worker.js
-    if (fs.existsSync('search_worker.js')) {
-      fs.copyFileSync('search_worker.js', 'dist/search_worker.js');
-      console.log('search_worker.js copied.');
-    }
-
-    // Copy blogs.json
-    if (fs.existsSync('blogs.json')) {
-      fs.copyFileSync('blogs.json', 'dist/blogs.json');
-      console.log('blogs.json copied.');
-    }
-
-    // Copy blogs_out
-    if (fs.existsSync('blogs_out')) {
-      copyDirSync('blogs_out', 'dist/blogs_out');
-      console.log('blogs_out copied.');
-    }
-
-
-    // Copy agent-commit-tracker
-    if (fs.existsSync('agent-commit-tracker')) {
-      copyDirSync('agent-commit-tracker', 'dist/agent-commit-tracker');
-      console.log('agent-commit-tracker copied.');
-    }
-
   } catch (error) {
     console.error('Error during minification:', error);
+    process.exitCode = 1;
   }
 }
 
-if (!fs.existsSync('dist')){
-    fs.mkdirSync('dist');
-}
 minifyFiles();
